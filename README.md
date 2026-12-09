@@ -2,7 +2,7 @@
 
 Website for DGONIX, a streetwear hoodie brand. I handled the visual design and front-end development: landing page, product catalog with a shopping cart, and a contact page.
 
-**Live demo:** https://viferriffo.github.io/dgonix/
+**Live demo:** https://viferriffo.github.io/DGONIX/
 
 ![Landing page](screenshots/inicio.jpg)
 
@@ -28,7 +28,7 @@ Website for DGONIX, a streetwear hoodie brand. I handled the visual design and f
 No build step is needed. Clone the repository and open `index.html` in your browser:
 
 ```bash
-git clone https://github.com/Viferriffo/dgonix.git
+git clone https://github.com/Viferriffo/DGONIX.git
 ```
 
 ## Notes
